@@ -1,0 +1,25 @@
+{
+  "name": "bot-registro-dyguetto",
+  "version": "2.0.0",
+  "description": "Bot de registro e ranking para servidor Dyguetto Gang",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "registro",
+    "ranking"
+  ],
+  "author": "Dyguetto Gang",
+  "license": "MIT"
+}
